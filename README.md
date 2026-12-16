@@ -119,7 +119,7 @@ Inspect [V3 assessments](evidence/assessments.csv) and [paired predictions](evid
 
 For task `43-3061.00:2536`, V3 proposed **rule-based checks with human review** and medium judgement. It asked which criteria and standards the team uses. The offline fixture illustrates a hybrid alternative. The live rationale assumes standards are available without explicitly making that condition clear. The consultant should ask whether staff select catalogue entries or interpret free text before agreeing on either approach.
 
-The consolidated application returned `CREATED VERIFIED`. All 17 fields matched on read-back and the review status was `pending`. Repeating the command returned `DUPLICATE` with the same record ID. The [reviewed export](evidence/live_execution_2536.json) summarises the first execution. The repeat result was observed separately in the terminal.
+The consolidated application returned `CREATED VERIFIED`. All 17 fields matched on read-back and the review status was `pending`. Repeating the command returned `DUPLICATE` with the same record ID. The [reviewed export](evidence/live_execution_2536.json) summarises the first execution. The [duplicate execution evidence](evidence/live_duplicate_2536.txt) confirms that repeating the request returned the existing record ID.
 
 The [earlier example](examples/output_record.json) and [duplicate log](evidence/live_duplicate.txt) cover task 21506 before consolidation. These examples establish individual outcomes. Measuring the 95% verified-delivery target requires a larger series of eligible unique inputs under normal conditions.
 
