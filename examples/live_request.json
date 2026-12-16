@@ -1,0 +1,21 @@
+{
+  "fields": {
+    "source_key": "13-2011.00:21506",
+    "source_version": "31.0",
+    "occupation_code": "13-2011.00",
+    "task_id": 21506,
+    "occupation": "Accountants and Auditors",
+    "task": "Report to management about asset utilization and audit results, and recommend changes in operations and financial activities.",
+    "activity_type": "communication",
+    "automation_approach": "ai_assisted",
+    "human_involvement": "human_led",
+    "judgement_requirement": "high",
+    "supporting_evidence": "Report to management about asset utilization and audit results, and recommend changes in operations and financial activities.",
+    "rationale": "The task involves reporting and recommending changes, requiring high judgment and communication skills; AI can assist drafting reports but the human leads decisions.",
+    "automation_opportunity": "AI-assisted drafting and summarization of reports on asset utilization and audit results to support human recommendations.",
+    "human_responsibility": "Report to management about asset utilization and audit results, and recommend changes in operations and financial activities.",
+    "discovery_question": "What criteria and data sources do accountants use to determine the recommendations for changes?",
+    "review_status": "pending",
+    "processed_at": "2026-12-15T18:11:20.968970+00:00"
+  }
+}

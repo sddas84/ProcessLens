@@ -1,0 +1,15 @@
+{
+  "key": "43-3061.00:2536",
+  "task": "Review requisition orders to verify accuracy, terminology, and specifications.",
+  "assessment": {
+    "activity_type": "verification",
+    "automation_approach": "hybrid",
+    "judgement_requirement": "medium",
+    "supporting_evidence": "verify accuracy, terminology, and specifications",
+    "rationale": "If fixed criteria exist, AI could interpret terms before rules check specifications. The person would still perform the overall review.",
+    "automation_opportunity": "Interpret requisition terminology and compare the resulting attributes with defined specification limits where available.",
+    "human_responsibility": "Review requisition orders to verify accuracy, terminology, and specifications.",
+    "discovery_question": "Which specifications have fixed acceptance criteria that can be checked after interpreting the item description?",
+    "human_involvement": "human_led"
+  }
+}

@@ -1,0 +1,37 @@
+test_abstention (tests.test_assessment.Comparison.test_abstention) ... ok
+test_independent (tests.test_assessment.Comparison.test_independent) ... ok
+test_wrong_axis (tests.test_assessment.Comparison.test_wrong_axis) ... ok
+test_1150 (tests.test_contract.Contract.test_1150) ... ok
+test_bad_evidence (tests.test_contract.Contract.test_bad_evidence) ... ok
+test_both_unknown (tests.test_contract.Contract.test_both_unknown) ... ok
+test_missing_duty (tests.test_contract.Contract.test_missing_duty) ... ok
+test_missing_proposal (tests.test_contract.Contract.test_missing_proposal) ... ok
+test_bad_readback (tests.test_delivery.Delivery.test_bad_readback) ... ok
+test_delivery_duplicate (tests.test_delivery.Delivery.test_delivery_duplicate) ... ok
+test_reject (tests.test_delivery.Delivery.test_reject) ... ok
+test_retry (tests.test_delivery.Delivery.test_retry) ... ok
+test_timeout_after_write (tests.test_delivery.Delivery.test_timeout_after_write) ... ok
+test_uncertain (tests.test_delivery.Delivery.test_uncertain) ... ok
+test_auth_failure (tests.test_events.EventChecks.test_auth_failure) ... ok
+test_log_minimisation (tests.test_events.EventChecks.test_log_minimisation) ... ok
+test_rate_limit (tests.test_events.EventChecks.test_rate_limit) ... ok
+test_invalid_write (tests.test_examples.SubmissionExamples.test_invalid_write) ... ok
+test_reject_invented_quote (tests.test_examples.SubmissionExamples.test_reject_invented_quote) ... ok
+test_response (tests.test_examples.SubmissionExamples.test_response) ... ok
+test_traceability (tests.test_examples.SubmissionExamples.test_traceability) ... ok
+test_duplicate (tests.test_input_validation.InputValidation.test_duplicate) ... ok
+test_header (tests.test_input_validation.InputValidation.test_header) ... ok
+test_invalid (tests.test_input_validation.InputValidation.test_invalid) ... ok
+test_optional (tests.test_input_validation.InputValidation.test_optional) ... ok
+test_source (tests.test_input_validation.InputValidation.test_source) ... ok
+test_authority (tests.test_offline.Offline.test_authority) ... ok
+test_known_duty (tests.test_offline.Offline.test_known_duty) ... ok
+test_pipeline (tests.test_offline.Offline.test_pipeline) ... ok
+test_bad_output (tests.test_workflow.Checks.test_bad_output) ... ok
+test_blind_split (tests.test_workflow.Checks.test_blind_split) ... ok
+test_new_role (tests.test_workflow.Checks.test_new_role) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 0.022s
+
+OK

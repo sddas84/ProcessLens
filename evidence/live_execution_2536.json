@@ -1,0 +1,31 @@
+{
+    "execution_mode": "live",
+    "source_key": "43-3061.00:2536",
+    "source_version": "31.0",
+    "model": "gpt-4.1-mini-2025-04-14",
+    "prompt_sha256": "576738a41c70728cc6dfa2391f85884f9407a2d6328d04e3b674e2bc93f883bb",
+    "processed_at": "2026-12-16T13:09:08.760295+00:00",
+    "input": {
+        "occupation": "Procurement Clerks",
+        "task": "Review requisition orders to verify accuracy, terminology, and specifications."
+    },
+    "assessment": {
+        "activity_type": "verification",
+        "automation_approach": "rule_based",
+        "human_involvement": "human_review",
+        "judgement_requirement": "medium",
+        "supporting_evidence": "Review requisition orders to verify accuracy, terminology, and specifications",
+        "rationale": "The task involves verifying order details which can be partially checked by rules, but terminology and specifications require human review due to medium judgement needs.",
+        "automation_opportunity": "automate initial checks of accuracy and terminology against known standards",
+        "human_responsibility": "Review requisition orders to verify accuracy, terminology, and specifications",
+        "discovery_question": "What criteria and standards are currently used to determine verification accuracy in requisition orders?"
+    },
+    "review_status": "pending",
+    "delivery": {
+        "destination": "Airtable",
+        "action": "CREATED",
+        "submitted_fields": 17,
+        "read_back_match": true,
+        "record_id_match": true
+    }
+}

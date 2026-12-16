@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+*.log
+logs/
+runs/
+evaluation/
+data/full*.csv
+*.pending.json

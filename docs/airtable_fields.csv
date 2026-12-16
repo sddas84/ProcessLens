@@ -1,0 +1,2 @@
+source_key,source_version,occupation_code,task_id,occupation,task,activity_type,automation_approach,human_involvement,judgement_requirement,supporting_evidence,rationale,automation_opportunity,human_responsibility,discovery_question,review_status,processed_at
+SETUP,SETUP,SETUP,1,SETUP,SETUP,SETUP,SETUP,SETUP,SETUP,SETUP,SETUP,SETUP,SETUP,SETUP,SETUP,SETUP

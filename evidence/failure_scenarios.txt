@@ -1,0 +1,8 @@
+ProcessLens reliability | OFFLINE | simulated model and Airtable | no external calls
+PASS | CSV | Line 2 — INPUT_MISSING: Task is required | no usable rows
+PASS | CSV | Line 3 — INPUT_TYPE: Task ID must be a positive integer of up to 8 digits | no usable rows
+PASS | 43-3061.00:2536 | malformed JSON | MODEL_JSON invalid JSON | zero POSTs
+PASS | 43-3061.00:2536 | missing rationale | MODEL_FIELD expected exactly nine fields | zero POSTs
+PASS | 43-3061.00:2536 | simulated POST failure | AIRTABLE HTTP 503 | HOLD unconfirmed write. Check pending file. | no blind retry
+PASS | 43-3061.00:2536 | DUPLICATE recDemo | two runs, one model call, one POST, one read-back
+6/6 required failure scenarios passed offline
