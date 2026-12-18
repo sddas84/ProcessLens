@@ -8,6 +8,15 @@ ProcessLens turns a public O*NET task description into a starting point for that
 
 [Quick start](#quick-start) · [Workflow](#workflow) · [Development](#development) · [Results](#results) · [Live setup](#live-setup) · [Repository map](#repository-map)
 
+
+## Project Presentation
+
+Explore the business case, assessment methodology, solution architecture,
+reliability controls and responsible AI principles behind ProcessLens.
+
+[View Presentation (PDF)](docs/ProcessLens_Presentation.pdf) · [Download PowerPoint with Demo Video](https://github.com/sddas84/ProcessLens/raw/refs/heads/main/docs/ProcessLens_Presentation.pptx)
+
+
 ## Quick start
 
 From the repository root in a fresh checkout, use Python 3.11. The offline demo and tests use the standard library and require no credentials. These commands use macOS or Linux shell syntax.
